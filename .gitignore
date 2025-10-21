@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+log.txt
+
+# Build & cache
+dist/
+build/
+.cache/
+.temp/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE configs
+.vscode/
+.idea/
+*.swp
+
+# AWS credentials or secrets (safety)
+aws-credentials.json
+
+# Optional: Mac/Linux temp files
+*.pid
+*.seed
+*.pid.lock
